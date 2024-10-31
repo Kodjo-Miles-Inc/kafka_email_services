@@ -2,6 +2,8 @@ from kafka import KafkaConsumer
 import json
 
 
+import utils.transport
+import utils.session
 class KafkaNotificationConsumer:
     def __init__(self, bootstrap_servers, topic, group_id):
         self.consumer = KafkaConsumer(
